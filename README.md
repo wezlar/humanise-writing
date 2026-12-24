@@ -13,7 +13,7 @@ There are two files, both plain markdown, so any AI tool can use them:
 
 1. Build the package from the repo folder:
    ```sh
-   zip humanise-writing.zip SKILL.md voice.md
+   git archive --prefix=humanise-writing/ -o humanise-writing.zip HEAD SKILL.md voice.md
    ```
 2. In claude.ai, open Settings and find the Skills section (usually under Capabilities).
 3. Upload `humanise-writing.zip`.
